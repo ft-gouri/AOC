@@ -22,6 +22,3 @@ const calculateFuels = (masses) => {
 };
 
 console.log(calculateFuels(masses));
-
-
-// 5110675
